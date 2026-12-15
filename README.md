@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/VisheshDayla/LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Math
 |  |
@@ -15,4 +16,32 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/VisheshDayla/LeetCode/tree/master/0029-divide-two-integers) |
+## Hash Table
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Sorting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
