@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/VisheshDayla/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/VisheshDayla/LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Math
@@ -19,6 +20,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/VisheshDayla/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
@@ -44,4 +46,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/VisheshDayla/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
