@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/VisheshDayla/LeetCode/tree/master/0029-divide-two-integers) |
+| [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -57,5 +58,14 @@
 ## String
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VisheshDayla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
+## Recursion
+|  |
+| ------- |
+| [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
 <!---LeetCode Topics End-->
