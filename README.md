@@ -7,12 +7,14 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/VisheshDayla/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0189-rotate-array](https://github.com/VisheshDayla/LeetCode/tree/master/0189-rotate-array) |
 | [0347-top-k-frequent-elements](https://github.com/VisheshDayla/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/VisheshDayla/LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Math
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/VisheshDayla/LeetCode/tree/master/0029-divide-two-integers) |
+| [0189-rotate-array](https://github.com/VisheshDayla/LeetCode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
 ## Bit Manipulation
 |  |
@@ -54,6 +56,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/VisheshDayla/LeetCode/tree/master/0189-rotate-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VisheshDayla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
