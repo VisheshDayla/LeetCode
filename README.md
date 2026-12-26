@@ -59,12 +59,14 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/VisheshDayla/LeetCode/tree/master/0189-rotate-array) |
+| [0925-long-pressed-name](https://github.com/VisheshDayla/LeetCode/tree/master/0925-long-pressed-name) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VisheshDayla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/VisheshDayla/LeetCode/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
+| [0925-long-pressed-name](https://github.com/VisheshDayla/LeetCode/tree/master/0925-long-pressed-name) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VisheshDayla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
