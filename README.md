@@ -17,6 +17,7 @@
 | [0067-add-binary](https://github.com/VisheshDayla/LeetCode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/VisheshDayla/LeetCode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
+| [2413-smallest-even-multiple](https://github.com/VisheshDayla/LeetCode/tree/master/2413-smallest-even-multiple) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -80,4 +81,8 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/VisheshDayla/LeetCode/tree/master/0067-add-binary) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/VisheshDayla/LeetCode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
