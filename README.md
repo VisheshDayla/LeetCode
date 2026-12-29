@@ -68,6 +68,7 @@
 | [0067-add-binary](https://github.com/VisheshDayla/LeetCode/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
 | [0925-long-pressed-name](https://github.com/VisheshDayla/LeetCode/tree/master/0925-long-pressed-name) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/VisheshDayla/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VisheshDayla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -85,4 +86,8 @@
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/VisheshDayla/LeetCode/tree/master/2413-smallest-even-multiple) |
+## Greedy
+|  |
+| ------- |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/VisheshDayla/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 <!---LeetCode Topics End-->
