@@ -65,6 +65,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/VisheshDayla/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/VisheshDayla/LeetCode/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/VisheshDayla/LeetCode/tree/master/0224-basic-calculator) |
 | [0925-long-pressed-name](https://github.com/VisheshDayla/LeetCode/tree/master/0925-long-pressed-name) |
